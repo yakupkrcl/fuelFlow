@@ -1,0 +1,197 @@
+/* ⚡ Side Drawer Ana Panel */
+.side-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 400px;
+  height: 100vh;
+  background: #ffffff;
+  box-shadow: -10px 0px 40px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid #f1f5f9;
+}
+
+.action-item {
+  padding: 12px 16px; /* 16'dan 12'ye çektik */
+  margin-bottom: 10px; /* 16'dan 10'a çektik */
+  border-radius: 16px; /* Daha kompakt bir görünüm */
+}
+
+.group-label {
+  font-size: 11px;
+  color: #A3AED0;
+  margin: 20px 0 10px 5px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+/* 🌑 Arka Plan Karartma (Overlay) */
+.drawer-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(27, 37, 89, 0.4);
+  backdrop-filter: blur(4px);
+  z-index: 999;
+}
+
+/* 🔝 Header Bölümü */
+.drawer-header {
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.drawer-header h3 {
+  color: #1b2559;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.close-drawer {
+  background: #f4f7fe;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1b2559;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.close-drawer:hover {
+  background: #feecee;
+  color: #ee5d50;
+}
+
+/* 📋 İçerik Alanı */
+.drawer-content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.quick-actions h4 {
+  color: #a3aed0;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+/* 🖱️ İşlem Kartları (Action Items) */
+.action-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #f1f5f9;
+  border-radius: 20px;
+  margin-bottom: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.action-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 10px 20px rgba(112, 144, 176, 0.1);
+  border-color: #4318ff;
+}
+
+/* İkon Kutuları */
+.action-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.action-icon.price { background: #eef2ff; color: #4318ff; }
+.action-icon.shift { background: #e6faf5; color: #05cd99; }
+.action-icon.tank { background: #fff9eb; color: #ffb800; }
+
+/* Bilgi Metni */
+.action-info span {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  color: #1b2559;
+  margin-bottom: 2px;
+}
+
+.action-info small {
+  color: #a3aed0;
+  font-size: 12px;
+}
+
+.action-icon.campaign { background: #fef4ff; color: #d63384; }
+
+.action-item:hover .action-icon.campaign {
+  background: #ee5d50;
+  color: #ffffff;
+}
+.action-icon.shift:hover {
+  background: #05cd99;
+  color: #ffffff;
+}
+
+.action-icon.price:hover {
+  background: #4318ff;
+  color: #ffffff;
+}
+.action-icon.tank:hover {
+  background: #ffb800;
+  color: #ffffff;
+}
+
+/* Drawer Başlık Alanı */
+.qa-section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 0 5px;
+}
+
+.qa-badge {
+  background: #E0ECFF;
+  color: #4318FF;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 4px 8px;
+  border-radius: 6px;
+  text-transform: uppercase;
+}
+
+/* Acil Durum Aksiyonu */
+.action-item.emergency {
+  border: 1px dashed #EE5D50;
+  background: #FFF5F5;
+}
+.action-item.emergency:hover { background: #FEE2E2; }
+.alert-bg { background: #EE5D50 !important; color: white !important; }
+.critical-text { color: #B91C1C !important; font-weight: 900 !important; }
+
+/* FixIt İkon Rengi */
+.fixit-icon { background: #F4F7FE !important; color: #1B2559 !important; }
+
+/* Genel İkon Geliştirme */
+.action-icon {
+  transition: transform 0.2s ease;
+}
+.action-item:hover .action-icon {
+  transform: scale(1.1) rotate(5deg);
+}

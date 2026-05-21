@@ -1,0 +1,32 @@
+.quick-price-page { padding: 32px; background: #fff; min-height: 100vh; }
+.save-all-btn { 
+  background: #4318FF; color: white; border: none; padding: 12px 24px; 
+  border-radius: 12px; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 8px;
+}
+
+.price-cards-grid { 
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); 
+  gap: 32px; margin-top: 32px; 
+}
+
+.price-premium-card {
+  background: white; border-radius: 20px; padding: 30px;
+  border: 1px solid #F1F5F9; box-shadow: 0px 10px 30px rgba(112, 144, 176, 0.08);
+  border-top: 5px solid var(--accent-color);
+}
+
+.price-badge { 
+  display: inline-block; padding: 6px 14px; background: #F4F7FE; 
+  border-radius: 8px; font-size: 12px; font-weight: 800; color: #1B2559; margin-bottom: 24px;
+}
+
+.price-compare-area { display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+
+.price-old span, .price-new span { font-size: 11px; font-weight: 700; color: #A3AED0; display: block; }
+.price-old h4 { color: #A3AED0; text-decoration: line-through; font-size: 20px; margin: 4px 0; }
+
+.price-new input {
+  font-size: 26px; font-weight: 800; color: #1B2559; border: none;
+  border-bottom: 2px dashed #CBD5E1; width: 110px; outline: none; margin-top: 4px;
+}
+.price-new input:focus { border-bottom-color: var(--accent-color); }

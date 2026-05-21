@@ -1,0 +1,73 @@
+/* 1. Reset: Tarayıcının kendi verdiği gizli boşlukları öldür */
+* {
+  margin: 0 !important;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Scrollbar ve ekran taşmalarını engelle */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background: #f8fafc; /* Tüm sayfa arka planını sabitle */
+}
+
+/* 2. Ana Konteyner */
+.layout {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  gap: 0 !important; /* Aradaki boşluğu kökten kapatan komut bu! */
+}
+
+/* 3. Sidebar: Genişliğini sabit tut ve duvara yasla */
+.sidebar-wrapper {
+  width: 280px;
+  height: 100%;
+  flex-shrink: 0;
+  background: #fff;
+  border-right: 1px solid #e9edf7; /* Sadece ince bir çizgi kalsın */
+  z-index: 10;
+}
+
+/* 4. Ana Panel (Navbar + İçerik) */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0; /* Flexbox'ın dışa taşmasını önleyen sigorta */
+  height: 100vh;
+  background: #f8fafc;
+}
+
+/* 5. Navbar: Üst tarafa ve Sidebar'a tam yapışmalı */
+.navbar {
+  width: 100% !important;
+  height: 70px;
+  background: #ffffff;
+  border-bottom: 1px solid #e9edf7;
+  display: flex;
+  align-items: center;
+  padding: 0 30px; /* İçerideki elemanlar için padding */
+}
+
+/* 6. İçerik Alanı: İşte Dashboard kartlarının olduğu yer */
+.content {
+  flex: 1;
+  padding: 25px; /* Sadece içeriğin Sidebar'dan uzaklığı */
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* 📱 Mobilde her şey yerli yerinde kalsın */
+@media (max-width: 1024px) {
+  .sidebar-wrapper {
+    position: fixed;
+    left: -280px;
+    z-index: 999;
+  }
+  .sidebar-wrapper.open {
+    left: 0;
+  }
+}

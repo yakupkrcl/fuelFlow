@@ -1,0 +1,18 @@
+/* src/layouts/MainLayout/MainLayout.css */
+
+.layout-container {
+  display: flex; /* Sidebar ve İçeriği yan yana dizer */
+  min-height: 100vh; /* Ekranın tamamını kaplar */
+  background-color: #f8fafc; /* Tasarımdaki o çok açık gri arka plan */
+}
+
+.main-content {
+  flex: 1; /* Sidebar dışındaki tüm boşluğu doldurur */
+  display: flex;
+  flex-direction: column; /* Navbar ve Sayfa içeriğini alt alta dizer */
+}
+
+.page-container {
+  padding: 24px; /* İçeriklerin kenarlara yapışmasını engeller, "kutu" havası verir */
+  overflow-y: auto; /* Sayfa uzunsa sadece burası kayar, sidebar sabit kalır */
+} 

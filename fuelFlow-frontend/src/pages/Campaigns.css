@@ -1,0 +1,56 @@
+.campaigns-page { padding: 32px; background: #f8fafc; min-height: 100vh; }
+
+/* Header */
+.page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+.header-info h2 { font-size: 26px; color: #1B2559; font-weight: 800; }
+.header-actions { display: flex; gap: 15px; }
+.active-strategy-count { background: white; padding: 10px 20px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; border: 1px solid #e2e8f0; }
+.add-campaign-btn { background: #1B2559; color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 8px; }
+
+/* Grid */
+.campaign-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; margin-bottom: 50px; }
+
+/* Card */
+.campaign-card { background: white; border-radius: 24px; padding: 25px; border: 1px solid #f1f5f9; transition: 0.3s; box-shadow: 0 10px 30px rgba(112, 144, 176, 0.05); }
+.campaign-card:hover { transform: translateY(-5px); border-color: var(--accent); }
+
+.card-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; }
+.c-icon-wrapper { width: 52px; height: 52px; border-radius: 16px; background: #F4F7FE; display: flex; align-items: center; justify-content: center; color: var(--accent); }
+
+.status-pill { padding: 6px 14px; border-radius: 20px; font-size: 11px; font-weight: 800; text-transform: uppercase; display: flex; align-items: center; }
+.status-pill.aktif { background: #E6FAF5; color: #05CD99; }
+.status-pill.planlandı { background: #EEF2FF; color: #4318FF; }
+.status-pill.pasif { background: #F4F7FE; color: #A3AED0; }
+.live-dot { width: 6px; height: 6px; background: #05CD99; border-radius: 50%; margin-right: 6px; animation: blink 1s infinite; }
+
+.impact-stats { display: flex; align-items: flex-end; gap: 15px; margin: 15px 0; }
+.discount-badge { font-size: 32px; font-weight: 900; color: var(--accent); }
+.v-row { color: #05CD99; font-weight: 800; font-size: 13px; }
+
+.p-bar-bg { width: 100%; height: 6px; background: #F4F7FE; border-radius: 10px; margin-top: 10px; }
+.p-bar-fill { height: 100%; border-radius: 10px; }
+
+.card-footer { display: flex; gap: 10px; padding-top: 20px; border-top: 1px solid #f1f5f9; }
+.c-btn { flex: 1; padding: 10px; border-radius: 10px; border: 1px solid #e2e8f0; background: white; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 13px; }
+.c-btn.primary { background: #1B2559; color: white; border: none; }
+
+/* Loyalty Section */
+.loyalty-section-elite { background: white; border-radius: 28px; padding: 32px; border: 1px solid #f1f5f9; box-shadow: 0 20px 40px rgba(0,0,0,0.03); }
+.loyalty-header-main { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+.l-title { display: flex; align-items: center; gap: 15px; }
+.l-title h3 { color: #1B2559; font-size: 20px; font-weight: 800; }
+.l-title p { color: #A3AED0; font-size: 14px; }
+.btn-loyalty-config { background: #F4F7FE; color: #4318FF; border: none; padding: 10px 20px; border-radius: 10px; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 8px; }
+
+.loyalty-table { width: 100%; border-collapse: collapse; }
+.loyalty-table th { text-align: left; padding: 15px; color: #A3AED0; font-size: 12px; text-transform: uppercase; border-bottom: 1px solid #f1f5f9; }
+.loyalty-row td { padding: 20px 15px; border-bottom: 1px solid #f8fafc; color: #1B2559; font-size: 14px; }
+.rank-cell { font-weight: 900; color: #4318FF; }
+.plate-cell strong { display: block; font-size: 15px; }
+.points-cell { font-weight: 900; }
+.badge-status { padding: 4px 10px; border-radius: 8px; font-size: 11px; font-weight: 800; }
+.badge-status.vip { background: #EEF2FF; color: #4318FF; }
+.badge-status.gold { background: #FFFBE6; color: #FFB800; }
+.btn-send-gift { background: white; border: 1px solid #e2e8f0; padding: 8px 12px; border-radius: 8px; font-size: 12px; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 6px; }
+
+@keyframes blink { 0% { opacity: 1; } 50% { opacity: 0.4; } 100% { opacity: 1; } }

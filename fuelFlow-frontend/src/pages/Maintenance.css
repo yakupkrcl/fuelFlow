@@ -1,0 +1,21 @@
+.maintenance-page { padding: 25px; animation: fadeIn 0.5s ease; }
+.service-btn { background: #1B2559; color: white; border: none; padding: 12px 20px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-weight: 700; cursor: pointer; }
+
+.maintenance-grid { display: grid; grid-template-columns: 350px 1fr; gap: 25px; margin-top: 25px; }
+.glass-card { background: white; padding: 25px; border-radius: 24px; box-shadow: 0px 18px 40px rgba(112, 144, 176, 0.08); }
+
+.score-circle { width: 120px; height: 120px; border: 8px solid #F4F7FE; border-top-color: #05CD99; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 20px auto; }
+.score-val { font-size: 24px; font-weight: 800; color: #1B2559; }
+.score-label { font-size: 10px; color: #A3AED0; text-transform: uppercase; }
+
+.health-details { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+.h-item { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #1B2559; }
+
+.log-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+.log-table th { text-align: left; color: #A3AED0; font-size: 12px; padding-bottom: 12px; border-bottom: 1px solid #F4F7FE; }
+.log-table td { padding: 15px 0; border-bottom: 1px solid #F4F7FE; font-size: 14px; color: #1B2559; }
+
+.status-tag { padding: 4px 10px; border-radius: 8px; font-size: 11px; font-weight: 700; }
+.status-tag.tamamlandı { background: #E6FFF5; color: #05CD99; }
+.status-tag.beklemede { background: #FFF9EB; color: #FFB800; }
+.status-tag.devam-ediyor { background: #E0ECFF; color: #4318FF; }

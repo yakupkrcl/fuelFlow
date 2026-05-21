@@ -1,0 +1,41 @@
+@keyframes wave-move {
+  0% { transform: translateX(0) translateZ(0) scaleY(1); }
+  50% { transform: translateX(-25%) translateZ(0) scaleY(0.8); }
+  100% { transform: translateX(-50%) translateZ(0) scaleY(1); }
+}
+
+.liquid-wave {
+  animation: wave-move 4s cubic-bezier(0.36, 0.45, 0.63, 0.53) infinite;
+  transform-origin: bottom;
+}
+body.light {
+  background: #f1f5f9;
+}
+
+body.light .sidebar {
+  background: white;
+  color: #1e293b;
+}
+
+body.light .navbar {
+  background: white;
+  color: #1e293b;
+}
+
+body {
+  background: linear-gradient(-45deg, #f4f7fe, #e0f2ff, #ffffff, #f0f4ff);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7) !important;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}

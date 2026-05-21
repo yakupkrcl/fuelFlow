@@ -1,0 +1,37 @@
+.finance-page { padding: 30px; background: #f8fafc; min-height: 100vh; }
+.finance-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 40px; }
+
+.balance-cards { display: flex; gap: 20px; }
+.b-card { 
+  background: white; padding: 20px 40px; border-radius: 20px; 
+  box-shadow: 0 10px 20px rgba(112, 144, 176, 0.05); border: 1px solid #f1f5f9;
+}
+.b-card span { font-size: 12px; color: #a3aed0; font-weight: 700; }
+.b-card h4 { font-size: 24px; font-weight: 800; margin-top: 5px; }
+.income h4 { color: #05cd99; } .expense h4 { color: #ee5d50; }
+
+.ledger-wrapper { 
+  background: white; border-radius: 24px; padding: 25px; 
+  box-shadow: 0 20px 40px rgba(0,0,0,0.03); border: 1px solid #f1f5f9;
+}
+
+.ledger-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; }
+.ledger-header h3 { display: flex; align-items: center; gap: 10px; color: #1b2559; }
+
+.ledger-table { width: 100%; border-collapse: collapse; }
+.ledger-table th { text-align: left; padding: 15px; color: #a3aed0; font-size: 11px; text-transform: uppercase; }
+.ledger-table td { padding: 18px 15px; border-top: 1px solid #f8fafc; font-size: 14px; }
+
+.tx-id { color: #4318ff; font-weight: 800; font-family: 'Courier New', Courier, monospace; }
+
+/* Hash Kutusu */
+.hash-box { 
+  background: #f4f7fe; padding: 6px 12px; border-radius: 8px; 
+  font-family: 'Courier New', Courier, monospace; font-size: 12px; color: #707ebe;
+  display: flex; align-items: center; gap: 6px; border: 1px solid #e2e8f0;
+}
+
+.income-text { color: #05cd99; font-weight: 800; display: flex; align-items: center; gap: 4px; }
+.expense-text { color: #ee5d50; font-weight: 800; display: flex; align-items: center; gap: 4px; }
+
+.verified-badge { background: #e6faf5; color: #05cd99; padding: 4px 10px; border-radius: 6px; font-size: 11px; font-weight: 800; }

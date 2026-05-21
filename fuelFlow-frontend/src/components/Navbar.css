@@ -1,0 +1,145 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px; /* Üst-alt padding'i 0 yaptık */
+  background: #ffffff; 
+  border-bottom: 1px solid #e9edf7;
+  height: 70px;
+  width: 100% !important;
+  margin: 0 !important; /* Sidebar'ın dibine kadar girsin */
+}
+
+.navbar-left h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1b2559;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon-btn {
+  background: #f4f7fe;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #a3aed0;
+  position: relative;
+  transition: 0.3s;
+}
+
+.icon-btn:hover {
+  background: #e2e8f0;
+  color: #4318ff;
+}
+
+.notification-dot {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 8px;
+  height: 8px;
+  background: #ee5d50;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.profil {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 10px;
+  padding-left: 15px;
+  border-left: 1px solid #e9edf7;
+}
+
+.profil-text {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+}
+
+.user-name {
+  font-weight: 700;
+  font-size: 14px;
+  color: #1b2559;
+}
+
+.user-role {
+  font-size: 11px;
+  color: #a3aed0;
+}
+
+.profil img {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 2px solid #4318ff;
+}
+/* Breadcrumb Stilleri */
+.breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.b-link { color: #a3aed0; text-decoration: none; transition: 0.2s; text-transform: capitalize; }
+.b-link:hover { color: #4318ff; }
+.b-link.active-link { color: #1b2559; font-weight: 700; }
+.b-sep { color: #a3aed0; }
+
+/* Arama Çubuğu */
+.nav-search {
+  background: #f4f7fe;
+  padding: 8px 15px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #a3aed0;
+}
+.nav-search input { border: none; background: transparent; outline: none; font-size: 13px; }
+
+/* Drawer (Sağ Panel) */
+.side-drawer {
+  position: fixed;
+  right: 0; top: 0;
+  width: 400px; height: 100vh;
+  background: white;
+  z-index: 1000;
+  box-shadow: -10px 0 30px rgba(0,0,0,0.1);
+  padding: 30px;
+}
+.drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(4px);
+  z-index: 999;
+}
+.mobile-menu-btn {
+  display: none; /* Masaüstünde gizli */
+  background: #f4f7fe;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #1b2559;
+  margin-right: 15px;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 1024px) {
+  .mobile-menu-btn {
+    display: flex; /* Mobilde görünür */
+  }
+  .breadcrumb {
+    display: none; /* Mobilde yer kazanmak için breadcrumb'ı gizleyebiliriz */
+  }
+  .nav-search {
+    display: none; /* Mobilde arama çubuğunu gizle veya küçült */
+  }
+}
+

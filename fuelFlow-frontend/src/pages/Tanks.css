@@ -1,0 +1,59 @@
+.tanks-page { padding: 30px; background: #f8fafc; min-height: 100vh; }
+.tanks-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+
+.order-truck-btn {
+  background: #1B2559; color: white; border: none; padding: 12px 24px;
+  border-radius: 12px; font-weight: 700; display: flex; align-items: center; gap: 8px; cursor: pointer;
+}
+
+.tanks-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; }
+
+.tank-card {
+  background: white; border-radius: 24px; padding: 25px;
+  display: flex; flex-direction: column; align-items: center; gap: 20px;
+  box-shadow: 0 10px 30px rgba(112, 144, 176, 0.08); border: 1px solid #f1f5f9;
+}
+
+/* 🌊 Dalga Konteynırı */
+.tank-visual {
+  width: 140px; height: 140px; border-radius: 50%; border: 6px solid #f4f7fe;
+  position: relative; overflow: hidden; background: #f8fafc;
+  display: flex; align-items: center; justify-content: center;
+}
+
+.wave-container { position: absolute; bottom: 0; left: 0; width: 100%; height: 100%; }
+
+.wave {
+  position: absolute; bottom: 0; width: 100%; transition: height 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Dalga Efekti İçin Pseudo Element */
+.wave::before {
+  content: ""; position: absolute; width: 200%; height: 200%;
+  top: -185%; left: -50%; background: rgba(255, 255, 255, 0.2);
+  border-radius: 40%; animation: rotateWave 5s linear infinite;
+}
+
+@keyframes rotateWave {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.percentage-label { position: relative; z-index: 2; font-size: 22px; font-weight: 900; color: #1b2559; text-shadow: 0 2px 4px rgba(255,255,255,0.5); }
+
+/* 📊 Info Alanı */
+.tank-info { width: 100%; }
+.t-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
+.t-header h4 { font-size: 16px; font-weight: 800; color: #1b2559; }
+
+.t-stats { display: flex; justify-content: space-between; margin-bottom: 15px; }
+.t-stat span { display: block; font-size: 11px; color: #a3aed0; font-weight: 700; text-transform: uppercase; }
+.t-stat strong { font-size: 15px; color: #1b2559; }
+
+.t-progress-bg { width: 100%; height: 6px; background: #f4f7fe; border-radius: 10px; overflow: hidden; }
+.t-progress-bar { height: 100%; transition: width 1s ease-in-out; }
+
+/* 🚨 Kritik Durum Animasyonu */
+.tank-card.critical { border-color: #ee5d5033; background: #fffafa; }
+.blink { animation: blinker 1.5s linear infinite; }
+@keyframes blinker { 50% { opacity: 0; } }

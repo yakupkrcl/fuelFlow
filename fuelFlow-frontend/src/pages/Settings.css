@@ -1,0 +1,17 @@
+.settings-page { padding: 25px; animation: fadeIn 0.5s ease; }
+.save-btn { background: #4318FF; color: white; border: none; padding: 12px 24px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-weight: 700; cursor: pointer; }
+
+.settings-container { display: flex; flex-direction: column; gap: 25px; margin-top: 25px; max-width: 900px; }
+.section-title { display: flex; align-items: center; gap: 12px; color: #1B2559; margin-bottom: 20px; }
+.section-title h3 { margin: 0; font-size: 18px; }
+
+.input-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.input-group label { display: block; color: #A3AED0; font-size: 12px; font-weight: 700; margin-bottom: 8px; }
+.input-group input { width: 100%; padding: 12px; background: #F4F7FE; border: 1px solid #E0E5F2; border-radius: 12px; color: #1B2559; font-weight: 600; outline: none; }
+
+.toggle-list { display: flex; flex-direction: column; gap: 15px; }
+.toggle-item { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #F4F7FE; }
+.toggle-item span { color: #1B2559;font-weight :600 ; }
+
+.secondary-btn { background: #F4F7FE; color: #1B2559; border: none; padding: 10px 20px; border-radius: 10px; font-weight: 700; cursor: pointer; margin-right: 15px; }
+.secondary-btn.danger { color: #EE5D50; }

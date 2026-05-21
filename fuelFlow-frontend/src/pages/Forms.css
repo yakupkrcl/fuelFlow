@@ -1,0 +1,141 @@
+.form-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 50px;
+  min-height: calc(100vh - 100px);
+  background: #f8fafc;
+}
+
+.form-card {
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  padding: 40px;
+  border-radius: 30px;
+  border: 1px solid #f1f5f9;
+  box-shadow: 0 20px 50px rgba(112, 144, 176, 0.1);
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.form-header h2 {
+  color: #1b2559;
+  font-size: 24px;
+  font-weight: 800;
+  margin-top: 15px;
+}
+
+.form-header p {
+  color: #a3aed0;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.form-body {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-body label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1b2559;
+  margin-left: 5px;
+}
+
+.form-body input, 
+.form-body select, 
+.form-body textarea {
+  padding: 14px 20px;
+  border-radius: 16px;
+  border: 2px solid #f4f7fe;
+  background: #f4f7fe;
+  font-size: 14px;
+  color: #1b2559;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.form-body input:focus, 
+.form-body select:focus, 
+.form-body textarea:focus {
+  outline: none;
+  border-color: #4318ff;
+  background: white;
+}
+
+.form-body textarea {
+  height: 120px;
+  resize: none;
+}
+
+/* Sadakat Segment Butonları */
+.segment-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.seg-btn {
+  padding: 10px;
+  border-radius: 12px;
+  border: 2px solid #f4f7fe;
+  background: white;
+  font-size: 12px;
+  font-weight: 800;
+  color: #a3aed0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.seg-btn.active {
+  border-color: #05cd99;
+  color: #05cd99;
+  background: #e6faf5;
+}
+
+/* Gönder Butonları */
+.btn-submit {
+  margin-top: 15px;
+  padding: 16px;
+  border-radius: 16px;
+  border: none;
+  background: #4318ff;
+  color: white;
+  font-weight: 800;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+.btn-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(67, 24, 255, 0.2);
+  opacity: 0.9;
+}
+
+.btn-submit.loyalty-bg {
+  background: #05cd99;
+}
+
+.btn-submit.loyalty-bg:hover {
+  box-shadow: 0 10px 20px rgba(5, 205, 153, 0.2);
+}
+
+/* Mobilde tam genişlik */
+@media (max-width: 600px) {
+  .form-card {
+    padding: 25px;
+    margin: 15px;
+  }
+}

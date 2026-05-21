@@ -1,0 +1,113 @@
+.dashboard-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 24px;
+  max-width: 1600px;
+  margin: 0 auto;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.main-content-grid {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 25px;
+  align-items: stretch; /* Boyları eşitler knk */
+}
+
+/* Sol Sütun ve İçindeki Kartlar */
+.left-side-monitor {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.live-flow-card {
+  background: white;
+  padding: 20px;
+  border-radius: 24px;
+  box-shadow: 0px 18px 40px rgba(112, 144, 176, 0.08);
+  flex: 1; /* Grafiğin boyu uzadıkça bu kart aşağı sarkar, boşluk bırakmaz */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sağ Grafik Alanı */
+.chart-section {
+  background: white;
+  border-radius: 24px;
+  padding: 25px;
+  box-shadow: 0px 18px 40px rgba(112, 144, 176, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.chart-container-header h3 {
+  color: #1B2559;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* Canlı Akış Detayları */
+.flow-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #A3AED0;
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.pulse-indicator {
+  width: 8px;
+  height: 8px;
+  background: #05CD99;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #05CD99;
+  animation: pulse-ring 1.5s infinite;
+}
+
+.flow-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #F4F7FE;
+  padding: 12px;
+  border-radius: 16px;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.flow-item:hover { transform: translateX(5px); }
+
+.p-id { color: #4318FF; font-weight: 800; font-size: 12px; width: 30px; }
+.v-plate { display: block; color: #1B2559; font-weight: 700; font-size: 13px; }
+.v-type { color: #A3AED0; font-size: 11px; }
+.v-speed { color: #05CD99; font-weight: 800; font-size: 12px; }
+
+/* Alt Bilgi */
+.dashboard-footer {
+  margin-top: 10px;
+  padding-top: 15px;
+  border-top: 1px solid #E2E8F0;
+  color: #A3AED0;
+  font-size: 12px;
+}
+
+.dashboard-footer span { color: #05CD99; font-weight: 700; }
+
+@keyframes pulse-ring {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(2.5); opacity: 0; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .main-content-grid { grid-template-columns: 1fr; }
+}

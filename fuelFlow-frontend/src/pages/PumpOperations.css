@@ -1,0 +1,125 @@
+.pump-container {
+  padding: 20px;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.pump-header-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.title-section h2 {
+  color: #1B2559;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.title-section p {
+  color: #A3AED0;
+  font-size: 14px;
+}
+
+.live-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #E6FAF5;
+  color: #05CD99;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  background: #05CD99;
+  border-radius: 50%;
+  animation: pulse-ring 1.5s infinite;
+}
+
+/* Tablo Kartı */
+.table-card {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0px 20px 45px rgba(112, 144, 176, 0.05);
+  overflow-x: auto;
+}
+
+.pump-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.pump-table th {
+  color: #A3AED0;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 15px 10px;
+  border-bottom: 1px solid #F4F7FE;
+}
+
+.pump-table td {
+  padding: 20px 10px;
+  border-bottom: 1px solid #F4F7FE;
+  color: #1B2559;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.pump-id { color: #4318FF !important; }
+
+.fuel-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Durum Hapları (Status Pills) */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.status-pill.aktif { background: #E6FAF5; color: #05CD99; }
+.status-pill.arıza { background: #FEEEEE; color: #EE5D50; }
+.status-pill.beklemede { background: #FFF8E6; color: #FFB800; }
+
+.flow-rate { color: #05CD99 !important; }
+.total-vol { font-family: 'Courier New', Courier, monospace; }
+
+/* Detay Butonu */
+.detail-btn {
+  background: #F4F7FE;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  color: #4318FF;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: 0.3s;
+}
+
+.detail-btn:hover {
+  background: #4318FF;
+  color: white;
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(5, 205, 153, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(5, 205, 153, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(5, 205, 153, 0); }
+}
